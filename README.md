@@ -1,12 +1,12 @@
 # 🎙️ Voice Assistant (Python)
 
-## 📌 Overview
+## Overview
 This is a simple Voice Assistant built using Python.  
 It can recognize voice commands and perform basic tasks like telling time, date, opening websites, and more.
 
 ---
 
-## 🚀 Features
+##  Features
 - 👋 Responds to greetings (Hello, Hi)
 - ⏰ Tells current time
 - 📅 Tells current date
